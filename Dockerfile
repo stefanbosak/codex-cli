@@ -39,6 +39,7 @@ RUN apt-get update \
     iputils-ping \
     jq \
     kmod \
+    less \
     lsof \
     openssh-client \
     pigz \

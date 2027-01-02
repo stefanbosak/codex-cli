@@ -17,9 +17,9 @@
 <!-- VERSION_INFO_START -->
 | Component | Version |
 |-----------|---------|
-| **OpenAI codex CLI** | [`0.180.0`](https://github.com/openai/codex/releases/tag/rust-v0.180.0) |
+| **OpenAI codex CLI** | [`0.181.0-alpha.34`](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34) |
 
-> 🔄 Last updated: 2027-01-02T03:22:37Z · [Build #895](https://github.com/stefanbosak/codex-cli/actions/runs/53241113183)
+> 🔄 Last updated: 2027-01-02T05:21:58Z · [Build #896](https://github.com/stefanbosak/codex-cli/actions/runs/53253204775)
 <!-- VERSION_INFO_END -->
 
 ---
